@@ -2,6 +2,8 @@
 
 A beginner friendly Python project with a console version and a Streamlit web app. Both record student marks and report totals, averages, grades, and pass/fail status.
 
+![Project Demo](screencapture.png) 
+
 ## Streamlit app
 
 1. Install Python.
